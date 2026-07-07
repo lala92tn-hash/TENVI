@@ -1,0 +1,6 @@
+# soroban-sdk 26.x requires a recent Rust toolchain (>= 1.91).
+# `stellar contract build` compiles to the wasm32v1-none target.
+[toolchain]
+channel = "1.91.0"
+targets = ["wasm32v1-none"]
+components = ["rustfmt"]
