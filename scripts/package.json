@@ -1,0 +1,13 @@
+{
+  "name": "tenvi-e2e",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "End-to-end Testnet test for TenVi (register -> resolve -> pay -> verify)",
+  "scripts": {
+    "e2e": "node e2e.mjs"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "16.0.1"
+  }
+}
