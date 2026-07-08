@@ -23,3 +23,6 @@ frontend/.env
 # OS / editor
 .DS_Store
 *.log
+
+tenvi.bundle
+*.timestamp-*.mjs
